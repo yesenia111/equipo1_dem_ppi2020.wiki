@@ -1,6 +1,6 @@
 > > > > > > # Equipo Nº1
-##  Integrantes:
-### -Yesenia Quejada Rojas 
+####  Integrantes:
+# -Yesenia Quejada Rojas 
 ### -Juan Pablo Roldán Patiño
 ### -Alejandro Rodriguez Molina
 
